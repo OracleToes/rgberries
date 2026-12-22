@@ -1,0 +1,12 @@
+/* RGBerries: berry and leaf colours on true black */
+.theme-dark {
+  --color-base-00: #000000; --color-base-05: #010f0a; --color-base-10: #010f0a; --color-base-20: #032014;
+  --color-base-25: #06322e; --color-base-30: #0c4e47; --color-base-35: #0c4e47; --color-base-40: #0c4e47;
+  --color-base-50: #617799; --color-base-60: #7b9dab; --color-base-70: #7b9dab; --color-base-100: #d7dbc7;
+  --color-red: #e46e3d; --color-orange: #c2965d; --color-yellow: #e7b63b; --color-green: #83c174;
+  --color-cyan: #50b69c; --color-blue: #7f9edd; --color-purple: #a889c3; --color-pink: #c2a8d8;
+  --text-selection: #0a5a5099; --text-highlight-bg: #4b540a;
+  --h1-color: #e7b63b; --h2-color: #50b69c; --h3-color: #c8c281; --h4-color: #83c174; --h5-color: #7f9edd; --h6-color: #a889c3;
+  --link-color: #50b69c; --link-external-color: #3395a9; --tag-color: #c8c281; --tag-background: #032014;
+  --text-on-accent: #000000;
+}

@@ -1,0 +1,15 @@
+/* RGBerries: berry and leaf colours on true black */
+:root {
+  --lwt-accent-color: #000000 !important; --lwt-text-color: #7b9dab !important;
+  --toolbox-background-color: #000000 !important; --toolbox-background-color-inactive: #000000 !important;
+  --toolbar-background-color: #010f0a !important; --toolbar-text-color: #d7dbc7 !important;
+  --toolbarbutton-icon-fill: #7b9dab !important;
+  --toolbar-field-background-color: #000000 !important; --toolbar-field-text-color: #d7dbc7 !important;
+  --urlbar-background-color: #000000 !important; --urlbar-background-color-focused: #000000 !important;
+  --tab-background-color-selected: #06322e !important; --tab-text-color-selected: #d7dbc7 !important; --tab-background-color-hover: #032014 !important;
+  --urlbarview-background-color-hover: #032014 !important; --urlbarview-background-color-selected: #06322e !important; --urlbarview-text-color-selected: #d7dbc7 !important;
+  --panel-background-color: #010f0a !important; --panel-text-color: #d7dbc7 !important; --panel-border-color: #0c4e47 !important;
+  --sidebar-background-color: #000000 !important; --sidebar-text-color: #d7dbc7 !important;
+  --tabpanel-background-color: #000000 !important; --chrome-content-separator-color: #0c4e47 !important;
+  --color-accent-primary: #50b69c !important; --focus-outline-color: #50b69c !important;
+}

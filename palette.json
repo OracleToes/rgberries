@@ -1,0 +1,43 @@
+{
+  "name": "RGBerries",
+  "colors": {
+    "background": "#000000",
+    "raised": "#010f0a",
+    "chip": "#0a2f44",
+    "selection": "#06322e",
+    "selection_quiet": "#032014",
+    "border": "#0c4e47",
+    "selected_text": "#0a5a50",
+    "button": "#17695c",
+    "text": "#d7dbc7",
+    "muted": "#7b9dab",
+    "faint": "#617799",
+    "teal": "#50b69c",
+    "green": "#83c174",
+    "blue": "#3395a9",
+    "periwinkle": "#7f9edd",
+    "plum": "#a889c3",
+    "tan": "#c2965d",
+    "sand": "#c8c281",
+    "amber": "#e7b63b",
+    "rust": "#e46e3d"
+  },
+  "ansi": [
+    "#000000",
+    "#e46e3d",
+    "#83c174",
+    "#e7b63b",
+    "#7f9edd",
+    "#a889c3",
+    "#50b69c",
+    "#d7dbc7",
+    "#617799",
+    "#f0906a",
+    "#a3d696",
+    "#f2cc6b",
+    "#a3b9e8",
+    "#c2a8d8",
+    "#7ed0ba",
+    "#eef0e2"
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 330" font-family="ui-monospace, monospace">
+<rect width="880" height="330" rx="12" fill="#000000"/><rect x="12" y="12" width="856" height="306" rx="8" fill="none" stroke="#50b69c"/>
+<rect x="32" y="4" width="112" height="16" fill="#000000"/><text x="40" y="17" font-size="15" font-weight="bold" fill="#d7dbc7">RGBerries</text>
+<rect x="36" y="44" width="92" height="72" rx="6" fill="#000000" stroke="#0c4e47"/><text x="36" y="136" font-size="12" fill="#d7dbc7">page</text><text x="36" y="152" font-size="12" fill="#7b9dab">#000000</text>
+<rect x="138" y="44" width="92" height="72" rx="6" fill="#010f0a" stroke="#0c4e47"/><text x="138" y="136" font-size="12" fill="#d7dbc7">raised</text><text x="138" y="152" font-size="12" fill="#7b9dab">#010f0a</text>
+<rect x="240" y="44" width="92" height="72" rx="6" fill="#06322e" stroke="#0c4e47"/><text x="240" y="136" font-size="12" fill="#d7dbc7">selection</text><text x="240" y="152" font-size="12" fill="#7b9dab">#06322e</text>
+<rect x="342" y="44" width="92" height="72" rx="6" fill="#0c4e47" stroke="#0c4e47"/><text x="342" y="136" font-size="12" fill="#d7dbc7">border</text><text x="342" y="152" font-size="12" fill="#7b9dab">#0c4e47</text>
+<rect x="444" y="44" width="92" height="72" rx="6" fill="#617799" stroke="#0c4e47"/><text x="444" y="136" font-size="12" fill="#d7dbc7">faint</text><text x="444" y="152" font-size="12" fill="#7b9dab">#617799</text>
+<rect x="546" y="44" width="92" height="72" rx="6" fill="#7b9dab" stroke="#0c4e47"/><text x="546" y="136" font-size="12" fill="#d7dbc7">muted</text><text x="546" y="152" font-size="12" fill="#7b9dab">#7b9dab</text>
+<rect x="648" y="44" width="92" height="72" rx="6" fill="#d7dbc7" stroke="#0c4e47"/><text x="648" y="136" font-size="12" fill="#d7dbc7">text</text><text x="648" y="152" font-size="12" fill="#7b9dab">#d7dbc7</text>
+<rect x="750" y="44" width="92" height="72" rx="6" fill="#50b69c" stroke="#0c4e47"/><text x="750" y="136" font-size="12" fill="#d7dbc7">accent</text><text x="750" y="152" font-size="12" fill="#7b9dab">#50b69c</text>
+<rect x="36" y="178" width="92" height="72" rx="6" fill="#83c174" stroke="#0c4e47"/><text x="36" y="270" font-size="12" fill="#d7dbc7">green</text><text x="36" y="286" font-size="12" fill="#7b9dab">#83c174</text>
+<rect x="138" y="178" width="92" height="72" rx="6" fill="#3395a9" stroke="#0c4e47"/><text x="138" y="270" font-size="12" fill="#d7dbc7">blue</text><text x="138" y="286" font-size="12" fill="#7b9dab">#3395a9</text>
+<rect x="240" y="178" width="92" height="72" rx="6" fill="#7f9edd" stroke="#0c4e47"/><text x="240" y="270" font-size="12" fill="#d7dbc7">periwinkle</text><text x="240" y="286" font-size="12" fill="#7b9dab">#7f9edd</text>
+<rect x="342" y="178" width="92" height="72" rx="6" fill="#a889c3" stroke="#0c4e47"/><text x="342" y="270" font-size="12" fill="#d7dbc7">plum</text><text x="342" y="286" font-size="12" fill="#7b9dab">#a889c3</text>
+<rect x="444" y="178" width="92" height="72" rx="6" fill="#c2965d" stroke="#0c4e47"/><text x="444" y="270" font-size="12" fill="#d7dbc7">tan</text><text x="444" y="286" font-size="12" fill="#7b9dab">#c2965d</text>
+<rect x="546" y="178" width="92" height="72" rx="6" fill="#c8c281" stroke="#0c4e47"/><text x="546" y="270" font-size="12" fill="#d7dbc7">sand</text><text x="546" y="286" font-size="12" fill="#7b9dab">#c8c281</text>
+<rect x="648" y="178" width="92" height="72" rx="6" fill="#e7b63b" stroke="#0c4e47"/><text x="648" y="270" font-size="12" fill="#d7dbc7">amber</text><text x="648" y="286" font-size="12" fill="#7b9dab">#e7b63b</text>
+<rect x="750" y="178" width="92" height="72" rx="6" fill="#e46e3d" stroke="#0c4e47"/><text x="750" y="270" font-size="12" fill="#d7dbc7">rust</text><text x="750" y="286" font-size="12" fill="#7b9dab">#e46e3d</text>
+</svg>

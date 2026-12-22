@@ -1,0 +1,9 @@
+/* RGBerries for libadwaita apps, which take named colours and ignore the GTK theme */
+:root {
+  --accent-bg-color: #17695c; --accent-fg-color: #d7dbc7; --accent-color: #50b69c;
+  --destructive-bg-color: #a5431c; --destructive-color: #e46e3d; --success-color: #83c174; --warning-color: #e7b63b; --error-color: #e46e3d;
+  --window-bg-color: #000000; --window-fg-color: #d7dbc7; --view-bg-color: #000000; --view-fg-color: #d7dbc7;
+  --headerbar-bg-color: #010f0a; --headerbar-fg-color: #d7dbc7; --headerbar-backdrop-color: #000000;
+  --sidebar-bg-color: #010f0a; --sidebar-fg-color: #d7dbc7; --sidebar-backdrop-color: #000000; --secondary-sidebar-bg-color: #010f0a;
+  --card-bg-color: #010f0a; --card-fg-color: #d7dbc7; --popover-bg-color: #010f0a; --popover-fg-color: #d7dbc7; --dialog-bg-color: #010f0a; --dialog-fg-color: #d7dbc7;
+}

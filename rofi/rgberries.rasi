@@ -1,0 +1,26 @@
+/* RGBerries: berry and leaf colours on true black */
+
+* {
+    background:      #000000;
+    background-color: @background;
+    foreground:      #d7dbc7;
+    border-color:    #0c4e47;
+    separatorcolor:  #50b69c;
+
+    normal-background:           #000000;
+    normal-foreground:           #d7dbc7;
+    alternate-normal-background: #010f0a;
+    alternate-normal-foreground: #d7dbc7;
+    selected-normal-background:  #50b69c;
+    selected-normal-foreground:  #000000;
+
+    active-background:           #50b69c;
+    active-foreground:           #000000;
+    selected-active-background:  #50b69c;
+    selected-active-foreground:  #000000;
+
+    urgent-background:           #e46e3d;
+    urgent-foreground:           #000000;
+    selected-urgent-background:  #e46e3d;
+    selected-urgent-foreground:  #000000;
+}
