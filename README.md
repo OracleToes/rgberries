@@ -1,12 +1,16 @@
 # RGBerries
 
+<p align="center"><img src="rgberries.png" width="320" alt="A drawing of a cluster of round berries, from cream at the top through greens, blues, ambers and plum to near black at the tip, with a dark teal outline"></p>
+
 A dark colour theme for terminals and desktops: cream text, leaf greens, berry
 and amber accents, and a teal border, on true black (`#000000`), so on an OLED
 screen the background is switched off.
 
 ![The RGBerries palette](palette.svg)
 
-All the colours are in [`palette.json`](palette.json).
+The palette comes from the drawing above. Most of its colours are used as they
+are; the plum, amber, rust and periwinkle were too dark to read as text on black,
+so they are lighter here. All the colours are in [`palette.json`](palette.json).
 
 ## Install
 
