@@ -12,6 +12,20 @@ The palette comes from the drawing above. Most of its colours are used as they
 are; the plum, amber, rust and periwinkle were too dark to read as text on black,
 so they are lighter here. All the colours are in [`palette.json`](palette.json).
 
+## Screenshots
+
+Vim, a shell and tmux:
+
+![Vim with a TypeScript file beside a shell with git output and the 16 terminal colours, inside tmux](screenshots/terminal.png)
+
+[Carto](https://github.com/OracleToes/cartographer), a terminal agent that uses RGBerries as its own theme:
+
+![Carto's transcript, with a sidebar, coloured voices and a context bar](screenshots/carto-transcript.png)
+
+| Its notes | Its file tree |
+| --- | --- |
+| ![Carto's Atlas: a list of notes beside the selected note](screenshots/carto-atlas.png) | ![Carto's tree: files beside the selected file's details](screenshots/carto-tree.png) |
+
 ## Install
 
 | Program | File | How |
